@@ -4,7 +4,7 @@ API позволяет открыть и закрыть меню, менять �
 
 ## Получите сервис UIcore
 
-Добавьте `uicore-api` как зависимость со scope `provided` (см. [README](../README.md)). После загрузки UIcore получите сервис через Bukkit:
+Добавьте `uicore-api` как зависимость со scope `provided` (см. [инструкцию по сборке API](https://github.com/kekaop/UIcore-API#сборка-api)). После загрузки UIcore получите сервис через Bukkit:
 
 ```java
 import org.orvencraft.uicore.api.UIcoreApi;
@@ -47,7 +47,7 @@ String page = api.getState(player, "my_menu", "page").orElse("1");
 api.clearState(player, "my_menu", "page");
 ```
 
-Состояние привязано к игроку и меню. Для выбора подготовленного шаблона в слоте используйте `setSlot(player, menuId, slotId, templateId)`; глобальный вариант не принимает `Player`. Подробности о слотах приведены в [руководстве](SLOTS_AND_TEMPLATES.md).
+Состояние привязано к игроку и меню. Для выбора подготовленного шаблона в слоте используйте `setSlot(player, menuId, slotId, templateId)`; глобальный вариант не принимает `Player`. Подробности о слотах приведены в [руководстве по шаблонам и слотам](Templates-slots-and-animation).
 
 ## Обрабатывайте события
 
@@ -63,4 +63,6 @@ public void onMenuClick(MenuClickEvent event) {
 }
 ```
 
-Для полного списка методов и полей смотрите [интерфейс `UIcoreApi`](../uicore-api/src/main/java/org/orvencraft/uicore/api/UIcoreApi.java) и исходники типов API в этом репозитории.
+Для полного списка методов и полей смотрите [интерфейс `UIcoreApi`](https://github.com/kekaop/UIcore-API/blob/main/uicore-api/src/main/java/org/orvencraft/uicore/api/UIcoreApi.java) и исходники типов API в репозитории.
+
+Английская версия API находится в [репозитории](https://github.com/kekaop/UIcore-API/blob/main/docs/API_EN.md).
