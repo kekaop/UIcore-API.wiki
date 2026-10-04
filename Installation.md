@@ -12,20 +12,20 @@ PlaceholderAPI, FancyNpcs, SkinsRestorer, FancyNpcsModel, BetterModel и CraftEn
 
 После первого запуска редактируйте меню в \`plugins/UIcore/menu/*.yml\`:
 
-\`\`\`text
+```text
 /uicore reload
 /uicore run demo_main
 /uicore stop
-\`\`\`
+```
 
-\`/uicore reload\` перечитывает меню, конфигурацию и настройки дополнительных модулей. Если YAML содержит ошибку, UIcore сообщит о ней в журнале; исправьте файл и повторите reload.
+`/uicore reload` перечитывает меню, конфигурацию и настройки дополнительных модулей. Если YAML содержит ошибку, UIcore сообщит о ней в журнале; исправьте файл и повторите reload.
 
 ## Файлы плагина
 
-- \`config.yml\` — камера, курсор, звуки, вход в меню и безопасность команд;
-- \`menu/*.yml\` — меню, элементы, шаблоны и слоты;
-- \`items.yml\` и \`text.yml\` — отдельные display-элементы;
-- \`wasd_config.yml\` и \`npc_config.yml\` — дополнительные модули;
-- \`commands.yml\` — разрешённые команды во время активной сцены.
+- `config.yml` — камера, курсор, звуки, вход в меню и безопасность команд;
+- `menu/*.yml` — меню, элементы, шаблоны и слоты;
+- `items.yml` и `text.yml` — отдельные display-элементы;
+- `wasd_config.yml` и `npc_config.yml` — дополнительные модули;
+- `commands.yml` — разрешённые команды во время активной сцены.
 
 Полное описание полей находится в [руководстве автора меню](Menu-authoring). Английская версия опубликована в [репозитории](https://github.com/kekaop/UIcore-API/blob/main/docs/PLUGIN_GUIDE_EN.md).
