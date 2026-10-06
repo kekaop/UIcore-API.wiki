@@ -10,9 +10,9 @@ UIcore устанавливается как готовый плагин. Пол
 
 PlaceholderAPI, FancyNpcs, SkinsRestorer, FancyNpcsModel, BetterModel и CraftEngine подключаются только для соответствующих дополнительных возможностей.
 
-После первого запуска редактируйте меню в `plugins/UIcore/menu/*.yml`:
+После первого запуска проверьте команды, затем редактируйте меню в `plugins/UIcore/menu/*.yml`:
 
-```text
+```
 /uicore reload
 /uicore run demo_main
 /uicore stop
