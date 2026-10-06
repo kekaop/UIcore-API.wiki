@@ -1,6 +1,6 @@
 # Установка и настройка
 
-UIcore устанавливается как готовый плагин. Положите JAR UIcore и PacketEvents в папку \`plugins/\` сервера и перезапустите сервер.
+UIcore устанавливается как готовый плагин. Положите JAR UIcore и PacketEvents в папку `plugins/` сервера и перезапустите сервер.
 
 Обязательные условия:
 
@@ -10,7 +10,7 @@ UIcore устанавливается как готовый плагин. Пол
 
 PlaceholderAPI, FancyNpcs, SkinsRestorer, FancyNpcsModel, BetterModel и CraftEngine подключаются только для соответствующих дополнительных возможностей.
 
-После первого запуска редактируйте меню в \`plugins/UIcore/menu/*.yml\`:
+После первого запуска редактируйте меню в `plugins/UIcore/menu/*.yml`:
 
 ```text
 /uicore reload
